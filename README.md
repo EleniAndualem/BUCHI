@@ -98,3 +98,8 @@ npm test
 ├── docker-compose.yml
 └── .env.example
 ```
+
+## Demo Video
+
+[Watch the demo video here](https://drive.google.com/file/d/1Nvw0AJqBY9qQfjbxHmabIsmyLg4OfrZ3/view?usp=sharing)
+
